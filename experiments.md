@@ -41,7 +41,7 @@ Several things change at once, so this is not part of the one-change-at-a-time s
 Fixed before running the test set: **C** (custom model) and **ResNet18** (`checkpoints/best_Resnet18.pt`, epoch 7, for comparison). No model changes after seeing the test results.
 
 - Chosen custom model: **C** (`checkpoints/best_C.pt`, epoch 23).
-- Reason: C has the highest val accuracy (0.9540). C and D are too close to separate by accuracy, so the decision rests on the shape of the curves: C is more stable, follows train more closely and is less noisy than D. From epoch 10 to 25, val accuracy changes by 1.40 points per epoch on average for C and 1.73 for D.
+- Reason: C has the highest val accuracy (0.9540). C and D are too close to separate by accuracy, so the decision rests on the shape of the curves: C is more stable, follows train more closely and is less noisy than D. From epoch 9 to 25, val accuracy changes by 1.40 points per epoch on average for C and 1.73 for D.
 - Limit of this choice: B is actually the least noisy run (0.58 points per epoch). C is preferred over B for its higher best val accuracy (0.9540 vs 0.9392) and lower minimum val loss (0.1256 vs 0.1552). The 1.5 point accuracy gap is still within the 1–2 point variation, with one run each.
 
 ## Final test results

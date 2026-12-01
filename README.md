@@ -128,7 +128,7 @@ From the 12 most confident ResNet18 mistakes on the test set (not a random sampl
 - At least one image contains both a dog and a cat but has a single label.
 - Some are clear photos of a single cat that the model still gets wrong with very high confidence.
 
-Image names are listed in [experiments.md](experiments.md). Run `analyze_errors.py` to reproduce the image grid.
+Some of these images are named in [experiments.md](experiments.md). Run `analyze_errors.py` to reproduce the image grid.
 
 ## Limitations
 - The model labels the **whole image**. It cannot locate animals, and it cannot answer "both".
