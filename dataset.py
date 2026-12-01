@@ -13,7 +13,9 @@ CLASSES = ["Cat", "Dog"]
 
 def list_images(cls):
     folder = os.path.join(DATA_DIR, cls)
-    return [os.path.join(folder, f) for f in os.listdir(folder) if f.lower().endswith(".jpg")]
+    return [
+        os.path.join(folder, f) for f in sorted(os.listdir(folder)) if f.lower().endswith(".jpg")
+    ]
 
 
 class CatDogDataset(Dataset):
