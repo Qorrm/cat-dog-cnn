@@ -1,0 +1,10 @@
+data/
+*.pt
+*.pth
+__pycache__/
+*.pyc
+.venv/
+tempCodeRunnerFile.py
+warnings.log
+errors_*.png
+grid.png
